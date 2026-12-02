@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.234",
+    "package": "https://raw.githubusercontent.com/hola630/feasy-updates/main/packages/feasy-v1.1.234.package",
+    "sha256": "4dd53f5ab74ef9eef746c62dd963cad26c240fd44af9d0ed60a5ee4bcbe374af",
+    "release_url": "https://github.com/hola630/proyectocangrejo/releases/tag/feasy-v1.1.234",
+    "published_at": "2026-12-02T20:01:02Z",
+    "tag": "feasy-v1.1.234",
+    "legacy": false
+  },
+  {
     "version": "1.1.231",
     "package": "https://raw.githubusercontent.com/hola630/feasy-updates/main/packages/feasy-v1.1.231.package",
     "sha256": "44d59d11da95d0f580b0d87d70c6ec5ed88316b05ac2889c459e47b9c3230324",

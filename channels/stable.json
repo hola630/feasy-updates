@@ -1,11 +1,11 @@
 {
   "channel": "stable",
-  "version": "1.1.243",
-  "package": "https://raw.githubusercontent.com/hola630/feasy-updates/main/packages/feasy-v1.1.243.package",
-  "sha256": "cc528a5a9af2f20fa77c77a7b79ac27030a00e1eba77a78f9ff0dbb8c34543d8",
-  "source_sha": "5b6160db01b40037e43ee9474a4499234d3e0a15",
-  "published_at": "2026-12-04T01:02:29Z",
-  "release_url": "https://github.com/hola630/proyectocangrejo/releases/tag/feasy-v1.1.243",
+  "version": "1.1.244",
+  "package": "https://raw.githubusercontent.com/hola630/feasy-updates/main/packages/feasy-v1.1.244.package",
+  "sha256": "d7159c386e68e391f4ab69d219982dcf43b222b2b81ed8c2ef847885888a2f35",
+  "source_sha": "59d421885d988a116598badb475076672e8a365a",
+  "published_at": "2026-12-05T00:20:47Z",
+  "release_url": "https://github.com/hola630/proyectocangrejo/releases/tag/feasy-v1.1.244",
   "force": false,
   "operation": "promote"
 }
